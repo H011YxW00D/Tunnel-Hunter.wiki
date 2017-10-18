@@ -30,6 +30,7 @@ ara1212@gmail.com
 +-+-+-+-+-+-+-+ +-+-+-+ +-+ +-+-+-+-+-+-+-+-+-+
 |H|u|n|t|i|n|g| |F|o|r| |A| |T|u|n|n|e|l|.|.|.|
 +-+-+-+-+-+-+-+ +-+-+-+ +-+ +-+-+-+-+-+-+-+-+-+
+
 **(If port 22 is open and since it is first in the list to try you will see only this indicating the tunnel is up)**
 
 Here is example output for a non allowed port 22 and allowed port of 8080:
@@ -51,8 +52,11 @@ ara1212@gmail.com
 +-+-+-+-+-+-+-+ +-+-+-+ +-+ +-+-+-+-+-+-+-+-+-+
 
 ssh: connect to host 74.208.182.71 port 21: Connection timed out
+
 ssh: connect to host 74.208.182.71 port 25: Connection timed out
+
 ssh: connect to host 74.208.182.71 port 53: Connection timed out
+
 **One again no output because a tunnel has been established.**
  
 
