@@ -51,11 +51,11 @@ ara1212@gmail.com
 |H|u|n|t|i|n|g| |F|o|r| |A| |T|u|n|n|e|l|.|.|.|
 +-+-+-+-+-+-+-+ +-+-+-+ +-+ +-+-+-+-+-+-+-+-+-+
 
-ssh: connect to host 74.208.182.71 port 21: Connection timed out
+ssh: connect to host 101.218.172.62 port 21: Connection timed out
 
-ssh: connect to host 74.208.182.71 port 25: Connection timed out
+ssh: connect to host 101.218.172.62 port 25: Connection timed out
 
-ssh: connect to host 74.208.182.71 port 53: Connection timed out
+ssh: connect to host 101.218.172.62 port 53: Connection timed out
 
 **One again no output because a tunnel has been established.**
  
@@ -74,7 +74,7 @@ and you will see the following out put if port 22 is allowed: (It's tried first)
 
 
 Description: Searches for SSH Tunnels established by Tunnel-Hunter.
-Written by Shane Rudy aka @Ho11yxW00D aka BlueSp4ce
+Written by Shane Rudy aka @H011YxW00D aka BlueSp4ce
 ara1212@gmail.com
 
 +-+-+-+-+-+-+-+ +-+-+-+ +-+ +-+-+-+-+-+-+
@@ -93,7 +93,7 @@ root@cflabsstager:~# ./Tunnel-Connect.sh
 /_/  \__,_/_/ /_/_/ /_/\___/_/      \____/\____/_/ /_/_/ /_/\___/\___/\__/ 
 
 Description: Searches for SSH Tunnels established by Tunnel-Hunter.
-Written by Shane Rudy aka @Ho11yxW00D aka BlueSp4ce
+Written by Shane Rudy aka @H011YxW00D aka BlueSp4ce
 ara1212@gmail.com
 
 +-+-+-+-+-+-+-+ +-+-+-+ +-+ +-+-+-+-+-+-+
