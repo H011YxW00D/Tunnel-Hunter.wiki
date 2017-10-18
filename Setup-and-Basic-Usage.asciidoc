@@ -33,7 +33,7 @@ ara1212@gmail.com
 
 **(If port 22 is open and since it is first in the list to try you will see only this indicating the tunnel is up)**
 
-Here is example output for a non allowed port 22 and allowed port of 8080:
+**Here is example output for a non allowed port 22 and allowed port of 8080:**
 
 root@kaliPI:/opt# ./Tunnel-Hunter.sh 
 
@@ -80,7 +80,7 @@ ara1212@gmail.com
 
 root@localhost's password: 
 
-If port 22 is not available but for example port 8080 is allowed you will see output like this: 
+**If port 22 is not available but for example port 8080 is allowed you will see output like this:** 
 root@cflabsstager:~# ./Tunnel-Connect.sh 
 
   ______                       __      ______                            __
@@ -135,6 +135,6 @@ ssh: connect to host localhost port 51494: Connection refused **(next port is 80
 
 root@localhost's password: 
 
-Enter your password and you will be dropped into the source device.
+**Enter your password and you will be dropped into the source device.**
 
 
