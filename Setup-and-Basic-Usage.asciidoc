@@ -15,7 +15,7 @@ The following steps should get you up and running.
 7. Edit/Add your ports in your /etc/ssh/sshd_config accordingly. ;)
 
 **Give it a test run. ./Tunnel-Hunter.sh. Since port 22 is the first port it tries, it will look like this:
-(Note that if you run these manually the output will resemble what you see below. Just hit CTRL+C to quit. This is not the case if you are running via cron. If running via cron do a less /root/tunnel.log)**
+(Note that if you run these manually the output will resemble what you see below. Just hit CTRL+C to quit. This is not the case if you are running via cron. If running via cron do a less /root/tunnel.log or tail -f /root/tunnel.log for troubleshooting)**
 
 Example Output:
 root@kaliPI:/opt# ./Tunnel-Hunter.sh 
