@@ -12,6 +12,8 @@ The following steps should get you up and running.
 
 6. On your device that you will be connecting to (source) or Pi generate a new ssh key pair like so: ssh-keygen -t rsa (Do not use a password.) then scp id_rsa.pub <user>@<yourhost>:.ssh/authorized_keys to your C2 or haxor box. **(Note that if you have other keys on your C2 box it's safest to just manually copy the contents of id_ras.pub to your authorized_keys file manually.) **
 
+7. Edit/Add your ports in your /etc/ssh/sshd_config accordingly. ;)
+
 **Give it a test run. ./Tunnel-Hunter.sh. Since port 22 is the first port it tries, it will look like this:
 (Note that if you run these manually the output will resemble what you see below. Just hit CTRL+C to quit. This is not the case if you are running via cron. If running via cron do a less /root/tunnel.log)**
 
