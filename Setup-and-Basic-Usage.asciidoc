@@ -94,7 +94,9 @@ ara1212@gmail.com
 +-+-+-+-+-+-+-+ +-+-+-+ +-+ +-+-+-+-+-+-+
 
 ssh: connect to host localhost port 522: Connection refused
+
 ssh: connect to host localhost port 521: Connection refused
+
 ssh: connect to host localhost port 525: Connection refused
 
 ssh: connect to host localhost port 553: Connection refused
@@ -126,6 +128,7 @@ ssh: connect to host localhost port 55500: Connection refused
 ssh: connect to host localhost port 58443: Connection refused
 
 ssh: connect to host localhost port 51494: Connection refused **(next port is 8080)**
+
 root@localhost's password: 
 
 Enter your password and you will be dropped into the source device.
