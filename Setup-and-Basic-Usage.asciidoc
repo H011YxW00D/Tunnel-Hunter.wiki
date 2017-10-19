@@ -1,4 +1,4 @@
-image:: Tunnel-Hunter/Tunnel-Hunter.png [Tunnel-Hunter]
+image::https://github.com/H011YxW00D/Tunnel-Hunter/Tunnel-Hunter.png[Tunnel-Hunter]
 
 The following steps should get you up and running. 
 
